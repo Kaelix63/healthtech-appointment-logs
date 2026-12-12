@@ -1,0 +1,19 @@
+# healthtech-appointment-logs
+
+> Searchable appointment workflow logs with patient-safe operational notifications in Python.
+
+## What this repository proves
+
+User outcome: A small appointment job that records a searchable decision without putting patient message content in logs.
+Use case: healthtech-observability
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `logs.ingest`
+
+Infrai capabilities used: logs.ingest, logs.search, account.keys.create, account.budget.set, account.webhooks.register, account.routing.set
+Runnable entry points: see README.md
+Verification sources: `tests/conftest.py`, `tests/test_appointment_job.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
